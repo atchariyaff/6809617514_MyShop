@@ -160,7 +160,7 @@
     }
 
     footer {
-        height: 200px;
+        height: 250px;
         background-color: darkblue;
         color: wheat;
         text-align: center;
@@ -176,5 +176,18 @@
 
             .social {
                 padding-bottom: 5px;
+            }
+    }
+
+    article {
+        background-color: #ffde59;
+        padding-top: 20px;
+        height: 1000px;
+        align-items: center;
+            .stName {
+                font-weight: bold;
+                color: rgb(28, 25, 82);
+                margin-bottom: 50px;
+                background-color: white;
             }
     }
