@@ -52,15 +52,16 @@
     text-align: center;
     font-size: 10rem; 
     font-family: "Playfair Display", serif;
-    color: black;
-    text-decoration: solid;
+    color: rgb(144, 5, 5);
+    font-weight: bold;
+    -webkit-text-stroke: 1px white;
     }
 
 
     section {
         background-color: #ffde59;
         padding-top: 20px;
-        height: 1500px;
+        height: 1600px;
 
             h3 {
                 display: flex;
