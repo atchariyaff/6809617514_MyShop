@@ -1,0 +1,162 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+    body {
+        font-family: "Segoe UI", "Prompt", sans-serif;
+        background-color: #fafafa;
+        margin: 0;
+        padding: 0;
+}
+
+    .top-bar {
+        height: 45px;
+        background-color: #ffde59;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 10px;
+            .top-bar-menu {
+                font-size: 25px;
+            }
+            .top-nav-menu {
+                display: flex;
+                list-style: none;
+
+                li {
+                    margin-left: 50px;
+                    
+                    a {
+                        color: rgb(55, 1, 1);
+                        text-decoration: none;
+                    }
+                }
+            }
+    }
+
+    .shop-name {
+        display: flex;
+        justify-content: center;
+        height: 657.7px;
+        background-size: cover;
+        align-items: center;
+        background-color: #fffdc8;
+        font-family: Playfair Display;
+        text-align: center;
+        padding: 110px;
+        background-image: url(/resource/pottery\ nav.webp);
+            .name {
+                font-size: 100pt ;
+                color: rgb(12, 12, 68);
+                -webkit-text-stroke: 2px wheat;
+            }
+    }
+
+    section {
+        background-color: #ffde59;
+
+            .product {
+                display: grid;
+                grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+                gap: 50px;
+                padding: 30px;
+            }
+
+            .product-card {
+                background: #fffaf0;
+                border: 1px solid #ccc;
+                border-radius: 15px;
+                text-align: center;
+                padding: 20px;
+                transition: transform 0.3s, box-shadow 0.3s;
+            }
+
+            .product-card:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            }
+
+            .product-card img {
+                width: 200px;
+                border-radius: 10px;
+            }
+
+            .pro-name {
+                font-size: 18px;
+                font-weight: bold;
+                margin: 10px 0;
+                color: #222;
+            }
+
+            .descripe {
+                font-size: 14px;
+                color: #555;
+                margin-bottom: 8px;
+            }
+
+            .size {
+                font-size: 13px;
+                color: #777;
+            }
+
+            .price {
+                font-size: 20px;
+                color: #e63946;
+                font-weight: bold;
+                margin: 15px 0;
+            }
+
+            .add-cart {
+                background: #ff6f61;
+                color: white;
+                border: none;
+                border-radius: 8px;
+                padding: 10px 15px;
+                cursor: pointer;
+                font-size: 14px;
+                transition: background 0.3s;
+            }
+
+            .add-cart:hover {
+                background: #e63946;
+            }
+
+            h3 {
+               display: flex;
+                justify-content: center;
+                align-items: center; 
+                padding-bottom: 10px;
+                color: #555;
+            }
+    }
+
+    .intro-vid {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: #ffde59;
+        padding-bottom: 50px;
+        
+    }
+
+    footer {
+        height: 200px;
+        background-color: darkblue;
+        color: wheat;
+        text-align: center;
+
+            .description {
+                padding-bottom: 10px;
+            }
+
+            .info {
+                justify-content: center;
+                padding-top: 20px;
+            }
+
+            .social {
+                padding-bottom: 5px;
+            }
+    }
+}
