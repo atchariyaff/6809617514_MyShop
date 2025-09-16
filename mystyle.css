@@ -2,6 +2,7 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+}
 
     body {
         font-family: "Segoe UI", "Prompt", sans-serif;
@@ -41,22 +42,45 @@
         height: 657.7px;
         background-size: cover;
         align-items: center;
-        background-color: #fffdc8;
         font-family: Playfair Display;
         text-align: center;
-        padding: 110px;
+        padding: 100px;
         background-image: url(/resource/pottery\ nav.webp);
-            .name {
-                font-size: 100pt ;
-                color: rgb(12, 12, 68);
-                -webkit-text-stroke: 2px wheat;
-            }
     }
+
+    .name {
+    text-align: center;
+    font-size: 10rem; 
+    font-family: "Playfair Display", serif;
+    color: black;
+    text-decoration: solid;
+    }
+
 
     section {
         background-color: #ffde59;
+        padding-top: 20px;
+        height: 1500px;
 
-            .product {
+            h3 {
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                padding-top: 10px; 
+                padding-bottom: 10px;
+                color: #555;
+            }
+
+            .AllPro {
+                display: flex;
+                justify-content: center;
+                text-align: center;
+                font-size: 30pt;
+                color: rgb(28, 25, 82);
+                
+            }
+
+             .product {
                 display: grid;
                 grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
                 gap: 50px;
@@ -122,13 +146,7 @@
                 background: #e63946;
             }
 
-            h3 {
-               display: flex;
-                justify-content: center;
-                align-items: center; 
-                padding-bottom: 10px;
-                color: #555;
-            }
+    
     }
 
     .intro-vid {
@@ -159,4 +177,3 @@
                 padding-bottom: 5px;
             }
     }
-}
